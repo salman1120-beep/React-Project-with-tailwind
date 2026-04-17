@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@keyframes fadeZoomIn{
+    0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+
+  }
+}
+
+.player-transition {
+    animation: fadeZoomIn 0.8s ease-in-out;
+}
